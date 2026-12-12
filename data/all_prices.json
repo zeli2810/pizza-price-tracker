@@ -6600,5 +6600,52 @@
         "branch_count": 44
       }
     }
+  },
+  {
+    "date": "2026-12-12",
+    "timestamp": "2026-12-12 07:00:22",
+    "chains": {
+      "pizzahut": {
+        "pu": {
+          "family": 77,
+          "meal_single": 89.9,
+          "meal_double": 125
+        },
+        "dlv": {
+          "family": 77,
+          "meal_single": 89.9,
+          "meal_double": 125
+        },
+        "error": null,
+        "branch_count": 104
+      },
+      "dominos": {
+        "pu": {
+          "family": null,
+          "meal_single": null,
+          "meal_double": null
+        },
+        "dlv": {
+          "family": null,
+          "meal_single": null,
+          "meal_double": null
+        },
+        "error": " | כל הסניפים סגורים"
+      },
+      "papajohns": {
+        "pu": {
+          "family": 64.9,
+          "meal_single": 94.0,
+          "meal_double": 125.0
+        },
+        "dlv": {
+          "family": 64.9,
+          "meal_single": 94.0,
+          "meal_double": 125.0
+        },
+        "error": null,
+        "branch_count": 44
+      }
+    }
   }
 ]
