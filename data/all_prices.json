@@ -6792,7 +6792,7 @@
   },
   {
     "date": "2026-12-16",
-    "timestamp": "2026-12-16 06:56:31",
+    "timestamp": "2026-12-16 22:07:59",
     "chains": {
       "pizzahut": {
         "pu": {
@@ -6810,16 +6810,17 @@
       },
       "dominos": {
         "pu": {
-          "family": null,
-          "meal_single": null,
-          "meal_double": null
+          "family": 58.3,
+          "meal_single": 33.0,
+          "meal_double": 96.0
         },
         "dlv": {
           "family": null,
           "meal_single": null,
           "meal_double": null
         },
-        "error": " | כל הסניפים סגורים"
+        "error": null,
+        "branch_count": 7
       },
       "papajohns": {
         "pu": {
