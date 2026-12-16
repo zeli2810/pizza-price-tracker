@@ -4894,5 +4894,41 @@
         "source": "scraped"
       }
     }
+  },
+  {
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16 07:00:13",
+    "chains": {
+      "dominos": {
+        "total": 65,
+        "tlv": 7,
+        "source": "scraped"
+      },
+      "pizzahut": {
+        "total": 98,
+        "tlv": 4,
+        "source": "scraped"
+      },
+      "papajohns": {
+        "total": 47,
+        "tlv": 4,
+        "source": "scraped"
+      },
+      "shemesh": {
+        "total": 100,
+        "tlv": 5,
+        "source": "scraped"
+      },
+      "story": {
+        "total": 58,
+        "tlv": 0,
+        "source": "scraped"
+      },
+      "prego": {
+        "total": 22,
+        "tlv": 3,
+        "source": "scraped"
+      }
+    }
   }
 ]
